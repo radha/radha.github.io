@@ -138,9 +138,10 @@ If this policy changes, the updated version will be posted at this address and
 the date at the top will change. Material changes will also be noted in the
 app's release notes on Google Play.
 
-- 22 December 2026: added "If you report a problem".
+- 22 December 2026: added "If you report a problem", and changed the contact
+  address.
 - 13 December 2026: first published, for version 1.0.
 
 ## Contact
 
-Questions about this policy, or to have an email you sent us deleted: **nukareddy@gmail.com**
+Questions about this policy, or to have an email you sent us deleted: **gridsage.tutor@gmail.com**
