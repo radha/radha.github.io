@@ -3,19 +3,20 @@ title: Privacy Policy
 ---
 # Privacy Policy — Phosphor Arcade
 
-**Last updated: 18 November 2026.** Applies to Phosphor Arcade
+**Last updated: 22 December 2026.** Applies to Phosphor Arcade
 (`io.github.radha.phosphor`), version 0.3.0 and later, distributed on Google
 Play.
 
 ## The short version
 
-Phosphor Arcade does not collect anything about you. There are no accounts, no
-sign-in, no analytics, no crash reporting, and no code in this app that sends
-your information anywhere.
+Phosphor Arcade does not collect anything about you. It has no accounts, no
+sign-in, and no analytics or crash reporting of its own, and none of Phosphor
+Arcade's own code sends your information anywhere.
 
 The app does show ads. The Google Mobile Ads SDK that serves them does collect
-information — your advertising ID, your IP address, and how you interact with
-the ads — and shares it with Google. All of the data collection connected to
+information — identifiers such as your advertising ID, your IP address,
+interactions such as app launches, taps and video views, and how the app and
+the SDK perform, including crash logs — and shares it with Google. All of the data collection connected to
 this app is Google's, done through that SDK, and it is described below.
 
 ## What the app stores on your device
@@ -44,9 +45,11 @@ The save also records whether, and on what day, the app last asked Google Play
 to show a rating sheet, and the day the app was first opened, which is used only
 to decide when a rating request may appear.
 
-The save file never leaves your device. It is not backed up to us, because there is
-no "us" to back it up to — no server exists. Android removes it when you
-uninstall the app.
+The app never sends the save file anywhere: we run no server. Cloud backup is
+turned off for this app, so Android does not copy it to your Google account.
+When you move to a new phone, Android's phone-to-phone transfer may still copy
+it to that new phone, which is yours; it never reaches us. Android removes it
+when you uninstall the app.
 
 None of it identifies you. There is no name, email address, phone number,
 location, contact list, photo, file, or device identifier in it.
@@ -54,16 +57,18 @@ location, contact list, photo, file, or device identifier in it.
 ## What Google collects through the ads
 
 Ads in Phosphor Arcade are served by the Google Mobile Ads SDK
-(`play-services-ads`, version 25.5.0). Google publishes the list of what that
-SDK collects and shares automatically, and this is that list:
+(`play-services-ads`, version 25.6.0). Where the law requires your consent to
+ads, the app asks for it first, through Google's User Messaging Platform
+(`user-messaging-platform`, version 4.0.0). Google publishes the list of what
+the ads SDK collects and shares automatically, and this is that list, as
+published on 22 December 2026:
 
 | What Google collects | What it is |
 |---|---|
-| **Advertising ID** | The resettable identifier Android provides for advertising. The app declares `com.google.android.gms.permission.AD_ID` so the SDK can read it. |
-| **App set ID** | An identifier that groups apps from the same developer on one device. |
-| **IP address** | Used, among other things, to estimate your general location. |
-| **User product interactions** | App launches, taps, and video views, as observed by the ads SDK. |
-| **Diagnostic information** | Performance measurements such as launch time, hang rate, and energy usage. |
+| **Device and account identifiers** | The Android advertising ID, the app set ID (which groups apps from the same developer on one device), and, if applicable, other identifiers related to signed-in accounts on the device. Phosphor Arcade has no accounts of its own and never reads or asks for yours; this wording is Google's description of what its SDK may collect. |
+| **IP address** | May be used to estimate the general location of your device. |
+| **User product interactions** | App launches, taps and video views, and other interaction information, as observed by the ads SDK. |
+| **Diagnostic information** | Information about the performance of the app and the SDK, including crash logs, app launch time, hang rate and energy usage. |
 
 Google uses all of the above for **advertising, analytics, and fraud
 prevention**, and states that it is encrypted in transit using TLS.
@@ -94,6 +99,9 @@ sheet appeared. We never receive it.
 - **Reset or delete your advertising ID.** Android Settings → Privacy →
   Ads. You can reset the ID or delete it entirely, which stops apps from
   receiving one.
+- **Change your consent answer.** Where consent rules require it, Settings in
+  the app shows a PRIVACY OPTIONS row that reopens the consent form. Where they
+  do not, the row is not shown.
 - **Delete everything the app stored.** Uninstalling Phosphor Arcade removes its
   saved file, the last shared picture and its caption, and all of your scores.
   Android Settings → Apps → Phosphor Arcade → Storage → Clear data does the same
@@ -105,11 +113,12 @@ Every permission the installed app holds, and what it is for:
 
 | Permission | Why |
 |---|---|
-| `INTERNET`, `ACCESS_NETWORK_STATE` | Requesting ads. Nothing else in the app uses the network. |
-| `VIBRATE` | Haptic feedback on taps and game events. You can turn haptics off in Settings. |
+| `android.permission.INTERNET`, `android.permission.ACCESS_NETWORK_STATE` | Requesting ads. Nothing else in the app uses the network. |
+| `android.permission.VIBRATE` | Haptic feedback on taps and game events. You can turn haptics off in Settings. |
 | `com.google.android.gms.permission.AD_ID` | The advertising ID, used by the ads SDK. |
-| `ACCESS_ADSERVICES_AD_ID`, `ACCESS_ADSERVICES_ATTRIBUTION`, `ACCESS_ADSERVICES_TOPICS` | Android Privacy Sandbox ad-services APIs, used by the ads SDK. |
-| `WAKE_LOCK`, `FOREGROUND_SERVICE` | Declared by the Google Mobile Ads SDK. The app's own code does not use them. |
+| `android.permission.ACCESS_ADSERVICES_AD_ID`, `android.permission.ACCESS_ADSERVICES_ATTRIBUTION`, `android.permission.ACCESS_ADSERVICES_TOPICS` | Android Privacy Sandbox ad-services APIs, used by the ads SDK. |
+| `android.permission.WAKE_LOCK`, `android.permission.FOREGROUND_SERVICE` | Declared by the Google Mobile Ads SDK. The app's own code does not use them. |
+| `io.github.radha.phosphor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` | Added by AndroidX so that only this app can reach its own broadcast receivers. |
 
 The app requests no runtime permissions. It never asks for camera, microphone,
 location, contacts, photos, or files, because it does not use any of them.
@@ -126,8 +135,12 @@ If this policy changes, the updated version will be posted at this address and
 the date at the top will change. Material changes will also be noted in the
 app's release notes on Google Play.
 
+- 22 December 2026: Google's ads SDK is now version 25.6.0, and its list of what
+  the SDK collects now names crash logs. Added the consent choice, Android's
+  phone-to-phone transfer and the last permission in the table, and changed the
+  contact address.
 - 18 November 2026: version 0.4.0 adds SHARE (a picture of your result saved privately and handed only to the app you pick) and a Google Play rating request after a new best. The ads SDK version above now reads 25.5.0, the version the app uses; it said 23.6.0.
 
 ## Contact
 
-Questions about this policy: **nukareddy@gmail.com**
+Questions about this policy: **gridsage.tutor@gmail.com**
