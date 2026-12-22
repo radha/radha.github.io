@@ -3,7 +3,7 @@ title: Privacy Policy
 ---
 # Privacy Policy — Gridsage: Sudoku Tutor
 
-**Last updated: 13 December 2026.** Applies to Gridsage: Sudoku Tutor
+**Last updated: 22 December 2026.** Applies to Gridsage: Sudoku Tutor
 (`io.github.radha.gridsage`), version 1.0 and later, distributed on Google Play.
 
 ## The short version
@@ -35,8 +35,9 @@ Google's ads SDK and its consent library also keep their own data on the
 device, including the answer you gave to the consent form, where one is shown.
 That data is Google's, and it is described below.
 
-The app never sends the files above anywhere, and there is no "us" to send
-them to: no server exists. Cloud backup is turned off for this app, so Android
+The app never sends the files above anywhere: we run no server. The one way
+any of it can reach us is an email you choose to send, described under
+"If you report a problem". Cloud backup is turned off for this app, so Android
 does not copy them to your Google account. When you move to a new phone,
 Android's phone-to-phone transfer may still copy them to that new phone, which
 is yours; they never reach us. Android removes them when you uninstall the app.
@@ -81,6 +82,21 @@ under Google's policies, and the app cannot see it or whether the sheet
 appeared. We never receive it. The Google Play library that shows it
 (`com.google.android.play:review`, version 2.0.2) adds no permission.
 
+## If you report a problem
+
+"Report a problem" in About opens a draft in your own email app. The app fills
+in its version, your phone's model and Android version, and the puzzle in
+progress if there is one: its level, the starting digits, the digits and notes
+you have entered, the selected cell, the clock, and your counts of mistakes and
+tutor uses. It is all plain text in the draft, so you can read it and delete
+anything you like. The app sends nothing itself: only you can send the email.
+On a phone with no email app, the same text opens in Android's share sheet
+instead.
+
+If you do send it, we receive it as we would any email, with your email address
+and whatever you wrote. We use it only to look into the problem and to answer
+you, and we delete it if you ask.
+
 ## Your choices
 
 - **Reset or delete your advertising ID.** Android Settings → Privacy →
@@ -122,8 +138,9 @@ If this policy changes, the updated version will be posted at this address and
 the date at the top will change. Material changes will also be noted in the
 app's release notes on Google Play.
 
+- 22 December 2026: added "If you report a problem".
 - 13 December 2026: first published, for version 1.0.
 
 ## Contact
 
-Questions about this policy: **nukareddy@gmail.com**
+Questions about this policy, or to have an email you sent us deleted: **nukareddy@gmail.com**
