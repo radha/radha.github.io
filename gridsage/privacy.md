@@ -48,17 +48,17 @@ number, location, contact list, photo, file, or device identifier in them.
 ## What Google collects through the ads
 
 Ads in Gridsage are served by the Google Mobile Ads SDK (`play-services-ads`,
-version 25.5.0). Where the law requires your consent to ads, the app asks for it
+version 25.6.0). Where the law requires your consent to ads, the app asks for it
 first, through Google's User Messaging Platform (`user-messaging-platform`,
 version 4.0.0). Google publishes the list of what the ads SDK collects and
-shares automatically, and this is that list, as published on 26 November 2026:
+shares automatically, and this is that list, as published on 22 December 2026:
 
 | What Google collects | What it is |
 |---|---|
 | **Device and account identifiers** | The Android advertising ID, the app set ID (which groups apps from the same developer on one device), and, if applicable, other identifiers related to signed-in accounts on the device. Gridsage has no accounts of its own and never reads or asks for your accounts; this wording is Google's description of what its SDK may collect. |
 | **IP address** | May be used to estimate the general location of your device. |
 | **User product interactions** | App launches, taps and video views, and other interaction information, as observed by the ads SDK. |
-| **Diagnostic information** | Information about the performance of the app and the SDK, including app launch time, hang rate and energy usage. |
+| **Diagnostic information** | Information about the performance of the app and the SDK, including crash logs, app launch time, hang rate and energy usage. |
 
 Google collects and shares all of the above automatically, for **advertising,
 analytics, and fraud prevention**, and states that it is encrypted in transit
@@ -139,7 +139,8 @@ the date at the top will change. Material changes will also be noted in the
 app's release notes on Google Play.
 
 - 22 December 2026: added "If you report a problem", and changed the contact
-  address.
+  address. Google's ads SDK is now version 25.6.0, and its list of what the SDK
+  collects now names crash logs.
 - 13 December 2026: first published, for version 1.0.
 
 ## Contact
